@@ -1,5 +1,4 @@
 -  Hi 👋, I’m Suhas 
- ![gitss](https://github.com/user-attachments/assets/b0f46138-ca2c-40e6-9618-247ed176dc81)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/game-of-life-dark.gif">
